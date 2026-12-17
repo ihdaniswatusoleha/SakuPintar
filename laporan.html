@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laporan Keuangan — SakuPintar</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
+
+  <div class="app-layout">
+    <!-- ==================== SIDEBAR DESKTOP ==================== -->
+    <aside class="sidebar" aria-label="Navigasi desktop">
+      <a href="beranda.html" class="brand">
+        <span class="brand-logo"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg></span></span>
+        <span class="brand-info">
+          <strong>SakuPintar</strong>
+          <small>Keuangan mahasiswa</small>
+        </span>
+      </a>
+
+      <nav aria-label="Menu utama">
+        <ul class="nav-list">
+          <li><a href="beranda.html" class="nav-link"><span class="nav-left"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span><span>Beranda</span></span></a></li>
+          <li><a href="transaksi.html" class="nav-link"><span class="nav-left"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M8 7h8M8 11h8M8 15h5"/></svg></span><span>Transaksi</span></span></a></li>
+          <li><a href="rencana.html" class="nav-link"><span class="nav-left"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span><span>Rencana Keuangan</span></span></a></li>
+          <li><a href="splitbill.html" class="nav-link"><span class="nav-left"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><span>Split Bill</span></span></a></li>
+          <li><a href="laporan.html" class="nav-link" aria-current="page"><span class="nav-left"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.2 15.9A10 10 0 1 1 8 2.8"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg></span><span>Laporan Keuangan</span></span></a></li>
+          <li><a href="sakuai.html" class="nav-link"><span class="nav-left"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.9 5.8L4.3 12l5.8 1.9L12 20l1.9-6.1L19.7 12l-5.8-3.2Z"/></svg></span><span>SakuAI</span></span></a></li>
+          <li><a href="sambungkan-akun.html" class="nav-link"><span class="nav-left"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.8 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></span><span>Sambungkan Akun</span></span></a></li>
+          <li><a href="profil.html" class="nav-link"><span class="nav-left"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span><span>Profil &amp; Akun</span></span></a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- ==================== KONTEN UTAMA ==================== -->
+    <div class="content-area">
+      <header class="mobile-bar">
+        <a href="beranda.html" class="brand">
+          <span class="brand-logo brand-logo-sm"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg></span></span>
+          <strong>SakuPintar</strong>
+        </a>
+        <a href="profil.html" class="btn btn-soft btn-icon" aria-label="Buka Profil">
+          <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
+        </a>
+      </header>
+
+      <main id="main-content" class="container" tabindex="-1">
+        <header class="page-head">
+          <div>
+            <h1>Laporan Keuangan</h1>
+            <p class="muted">Geser bulan untuk melihat rincian transaksi harian, atau pantau tren tahunanmu.</p>
+          </div>
+          <div class="tab-bar" role="tablist" aria-label="Mode tampilan laporan">
+            <button type="button" class="tab-btn is-active" id="tab-bulanan" role="tab" aria-selected="true">Per Bulan &amp; Harian</button>
+            <button type="button" class="tab-btn" id="tab-tahunan" role="tab" aria-selected="false">Rekap Tahunan 2026</button>
+          </div>
+        </header>
+
+        <!-- ==================== TAMPILAN PER BULAN (SLIDE KE SAMPING + RINCIAN PER HARI) ==================== -->
+        <div id="view-bulanan" class="stack">
+          <!-- Slider Bulan ke Samping -->
+          <section class="card" aria-label="Pilih bulan laporan">
+            <div class="row-between mb-2">
+              <strong>Pilih bulan (geser ke samping)</strong>
+              <span class="hint">Klik salah satu bulan untuk melihat detail harian</span>
+            </div>
+            <div class="month-slider-wrap">
+              <button type="button" class="btn btn-soft btn-icon" id="slide-left" aria-label="Geser bulan ke kiri">&#8249;</button>
+              <div class="month-slider" id="month-slider"></div>
+              <button type="button" class="btn btn-soft btn-icon" id="slide-right" aria-label="Geser bulan ke kanan">&#8250;</button>
+            </div>
+
+            <!-- Baris Unduh Laporan per Bulan -->
+            <div class="export-bar mt-3">
+              <div class="export-info">
+                <strong>Unduh Laporan Bulanan</strong>
+                <span class="hint">Pilih bulan yang ingin diunduh, lalu klik format Excel atau PDF.</span>
+              </div>
+              <div class="export-controls">
+                <label for="export-month-select" class="sr-only">Pilih bulan yang akan diunduh</label>
+                <select id="export-month-select" class="export-select" aria-label="Pilih bulan yang akan diunduh">
+                  <option value="jul">Juli 2026</option>
+                  <option value="agu">Agustus 2026</option>
+                  <option value="sep">September 2026</option>
+                  <option value="okt">Oktober 2026</option>
+                  <option value="nov">November 2026</option>
+                  <option value="des" selected>Desember 2026</option>
+                </select>
+                <button type="button" class="btn btn-leaf btn-sm" id="btn-export-excel">
+                  <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M8 13h8M8 17h8M10 9H8"/></svg></span>
+                  <span>Unduh Excel (.xlsx)</span>
+                </button>
+                <button type="button" class="btn btn-danger btn-sm" id="btn-export-pdf">
+                  <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></span>
+                  <span>Unduh PDF (.pdf)</span>
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <!-- Ringkasan Bulan Terpilih -->
+          <section class="grid-3" aria-label="Ringkasan bulan terpilih">
+            <div class="card stat-card"><span class="stat-label">Pemasukan</span><span class="stat-num mono txt-leaf" id="rep-in">Rp2.000.000</span></div>
+            <div class="card stat-card"><span class="stat-label">Pengeluaran</span><span class="stat-num mono txt-coral" id="rep-out">Rp600.000</span></div>
+            <div class="card stat-card"><span class="stat-label">Sisa arus kas</span><span class="stat-num mono" id="rep-bal">Rp1.400.000</span></div>
+          </section>
+
+          <!-- Grafik Donat + Kategori Bulan Terpilih -->
+          <section class="card" aria-labelledby="lap-kat-heading">
+            <h2 id="lap-kat-heading" class="mb-4">Pengeluaran per kategori (Desember 2026)</h2>
+            <div class="chart-grid">
+              <div class="donut-box">
+                <svg viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Grafik donat pengeluaran">
+                  <circle cx="100" cy="100" r="74" fill="transparent" stroke="#EEF4FA" stroke-width="24"/>
+                  <circle id="donut-makan" cx="100" cy="100" r="74" fill="transparent" stroke="#1D4ED8" stroke-width="24" stroke-dasharray="194 465" transform="rotate(-90 100 100)"/>
+                  <circle id="donut-trans" cx="100" cy="100" r="74" fill="transparent" stroke="#0EA5E9" stroke-width="24" stroke-dasharray="116 465" stroke-dashoffset="-194" transform="rotate(-90 100 100)"/>
+                  <circle id="donut-kuliah" cx="100" cy="100" r="74" fill="transparent" stroke="#10B981" stroke-width="24" stroke-dasharray="155 465" stroke-dashoffset="-310" transform="rotate(-90 100 100)"/>
+                </svg>
+                <div class="donut-center" aria-hidden="true">
+                  <small class="hint bold">Total keluar</small>
+                  <strong class="mono" id="donut-total">Rp600.000</strong>
+                </div>
+              </div>
+              <div class="stack" id="rep-cat-list"></div>
+            </div>
+          </section>
+
+          <!-- Rincian Transaksi Per Hari di Dalam Bulan Terpilih -->
+          <section class="card" aria-labelledby="daily-heading">
+            <div class="row-between mb-3">
+              <div>
+                <h2 id="daily-heading">Rincian transaksi harian di bulan ini</h2>
+                <p class="muted">Dikelompokkan per tanggal agar arus kas harianmu mudah dilacak.</p>
+              </div>
+              <span class="badge badge-sky" id="daily-badge">3 Hari Aktif</span>
+            </div>
+            <div class="stack" id="daily-breakdown"></div>
+          </section>
+        </div>
+
+        <!-- ==================== TAMPILAN REKAP TAHUNAN 2026 ==================== -->
+        <div id="view-tahunan" class="stack" hidden>
+          <section class="grid-3" aria-label="Ringkasan tahunan">
+            <div class="card stat-card">
+              <span class="stat-label">Total pemasukan 2026</span>
+              <span class="stat-num mono txt-leaf">Rp12.200.000</span>
+              <p class="hint">Semester Ganjil &amp; Genap</p>
+            </div>
+            <div class="card stat-card">
+              <span class="stat-label">Total pengeluaran 2026</span>
+              <span class="stat-num mono txt-coral">Rp4.550.000</span>
+              <p class="hint">Rata-rata Rp758.333 / bulan</p>
+            </div>
+            <div class="card stat-card">
+              <span class="stat-label">Akumulasi tabungan</span>
+              <span class="stat-num mono">Rp7.650.000</span>
+              <p class="hint">Rasio hemat 62% sangat sehat</p>
+            </div>
+          </section>
+
+          <section class="card" aria-labelledby="year-chart-heading">
+            <div class="row-between mb-3">
+              <div>
+                <h2 id="year-chart-heading">Perbandingan arus kas 6 bulan terakhir (2026)</h2>
+                <p class="muted">Grafik perbandingan pemasukan (hijau) vs pengeluaran (merah) tiap bulan.</p>
+              </div>
+              <div class="btn-row">
+                <span class="badge badge-leaf">Pemasukan</span>
+                <span class="badge badge-coral">Pengeluaran</span>
+              </div>
+            </div>
+
+            <div class="year-bars" id="year-bars"></div>
+          </section>
+
+          <section class="card" aria-labelledby="year-highlight-heading">
+            <h2 id="year-highlight-heading" class="mb-3">Sorotan keuangan tahun 2026</h2>
+            <div class="grid-2">
+              <div class="list-row">
+                <div>
+                  <strong>Bulan paling hemat</strong>
+                  <div class="hint">Desember 2026 (Pengeluaran hanya Rp600.000)</div>
+                </div>
+                <span class="badge badge-leaf">Hemat 70%</span>
+              </div>
+              <div class="list-row">
+                <div>
+                  <strong>Pos pengeluaran tahunan tertinggi</strong>
+                  <div class="hint">Makanan &amp; konsumsi harian</div>
+                </div>
+                <span class="mono bold">Rp1.950.000</span>
+              </div>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+
+    <!-- ==================== BILAH BAWAH PONSEL (MURNI HTML) ==================== -->
+    <nav class="bottom-nav" aria-label="Navigasi ponsel">
+      <a href="beranda.html" class="bottom-link">
+        <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span><span>Beranda</span>
+      </a>
+      <a href="transaksi.html" class="bottom-link">
+        <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M8 7h8M8 11h8M8 15h5"/></svg></span><span>Transaksi</span>
+      </a>
+      <a href="transaksi.html#form-catat" class="bottom-link bottom-catat">
+        <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></span><span>Catat</span>
+      </a>
+      <a href="rencana.html" class="bottom-link">
+        <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span><span>Rencana</span>
+      </a>
+      <details class="more-menu">
+        <summary class="bottom-link"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg></span><span>Lainnya</span></summary>
+        <div class="more-popup">
+          <a href="splitbill.html">Split Bill</a>
+          <a href="laporan.html">Laporan Keuangan</a>
+          <a href="sakuai.html">SakuAI</a>
+          <a href="sambungkan-akun.html">Sambungkan Akun</a>
+          <a href="profil.html">Profil &amp; Akun</a>
+        </div>
+      </details>
+    </nav>
+  </div>
+
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+  <!-- ==================== MASKOT BERUANG SAKU-AI ==================== -->
+  <a href="sakuai.html" class="bear-mascot" aria-label="Tanya SakuAI" title="Halo! Klik aku untuk tanya SakuAI">
+    <span class="bear-bubble">Tanya SakuAI!</span>
+    <svg class="bear-svg" viewBox="0 0 120 155" width="76" height="98" aria-hidden="true">
+      <!-- Bayangan lantai -->
+      <ellipse class="bear-shadow" cx="60" cy="147" rx="30" ry="6" fill="rgba(15, 23, 42, 0.14)"/>
+      <!-- Kaki kiri & kanan -->
+      <g class="bear-leg-left">
+        <rect x="37" y="114" width="18" height="28" rx="9" fill="#92400E"/>
+        <ellipse cx="46" cy="141" rx="11" ry="6" fill="#78350F"/>
+        <ellipse cx="46" cy="141" rx="6" ry="3" fill="#FDE68A"/>
+      </g>
+      <g class="bear-leg-right">
+        <rect x="65" y="114" width="18" height="28" rx="9" fill="#92400E"/>
+        <ellipse cx="74" cy="141" rx="11" ry="6" fill="#78350F"/>
+        <ellipse cx="74" cy="141" rx="6" ry="3" fill="#FDE68A"/>
+      </g>
+      <!-- Badan & Kaos SakuPintar -->
+      <g class="bear-torso">
+        <rect x="30" y="68" width="60" height="54" rx="26" fill="#B45309"/>
+        <!-- Kaos biru SakuPintar -->
+        <path d="M32 82 C32 72, 88 72, 88 82 L86 112 C86 118, 34 118, 34 112 Z" fill="#1D4ED8"/>
+        <!-- Saku kecil di kaos -->
+        <path d="M64 90 H78 V100 C78 104, 64 104, 64 100 Z" fill="#DBEAFE"/>
+        <circle cx="71" cy="94" r="2.2" fill="#FBBF24"/>
+      </g>
+      <!-- Tangan kiri -->
+      <g class="bear-arm-left">
+        <rect x="16" y="75" width="16" height="32" rx="8" transform="rotate(14 24 80)" fill="#B45309"/>
+        <circle cx="19" cy="105" r="7" fill="#FDE68A"/>
+      </g>
+      <!-- Tangan kanan melambai -->
+      <g class="bear-arm-right">
+        <rect x="86" y="56" width="16" height="32" rx="8" transform="rotate(-38 92 78)" fill="#B45309"/>
+        <circle cx="103" cy="57" r="7" fill="#FDE68A"/>
+      </g>
+      <!-- Kepala Beruang -->
+      <g class="bear-head">
+        <!-- Telinga -->
+        <circle cx="34" cy="24" r="12" fill="#92400E"/>
+        <circle cx="34" cy="24" r="6.5" fill="#FDE68A"/>
+        <circle cx="86" cy="24" r="12" fill="#92400E"/>
+        <circle cx="86" cy="24" r="6.5" fill="#FDE68A"/>
+        <!-- Wajah -->
+        <ellipse cx="60" cy="46" rx="32" ry="27" fill="#B45309"/>
+        <!-- Moncong -->
+        <ellipse cx="60" cy="53" rx="14" ry="10.5" fill="#FEF3C7"/>
+        <!-- Hidung & Senyum -->
+        <ellipse cx="60" cy="49" rx="5.5" ry="3.8" fill="#0F172A"/>
+        <path d="M54 56 Q60 61 66 56" stroke="#0F172A" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+        <!-- Mata berkedip -->
+        <g class="bear-eyes">
+          <circle cx="47" cy="41" r="3.5" fill="#0F172A"/>
+          <circle cx="48.2" cy="39.8" r="1.2" fill="#FFFFFF"/>
+          <circle cx="73" cy="41" r="3.5" fill="#0F172A"/>
+          <circle cx="74.2" cy="39.8" r="1.2" fill="#FFFFFF"/>
+        </g>
+        <!-- Pipi merona -->
+        <ellipse cx="40" cy="49" rx="4.5" ry="2.5" fill="#FCA5A5" opacity="0.75"/>
+        <ellipse cx="80" cy="49" rx="4.5" ry="2.5" fill="#FCA5A5" opacity="0.75"/>
+      </g>
+    </svg>
+  </a>
+
+  <script>
+    const monthlyReports = [
+      {
+        id: 'jul',
+        label: 'Juli 2026',
+        short: 'Jul 2026',
+        income: 2000000,
+        expense: 850000,
+        cats: [
+          { name: 'Makanan', amount: 350000, color: '#1D4ED8' },
+          { name: 'Transportasi', amount: 200000, color: '#0EA5E9' },
+          { name: 'Kebutuhan Kuliah', amount: 300000, color: '#10B981' }
+        ],
+        days: [
+          { date: '05 Juli 2026', items: [{ title: 'Transfer uang bulanan', cat: 'Uang Bulanan', type: 'income', amount: 2000000 }] },
+          { date: '14 Juli 2026', items: [{ title: 'Beli buku diktat semester', cat: 'Kebutuhan Kuliah', type: 'expense', amount: 300000 }, { title: 'Makan siang & kopi', cat: 'Makanan', type: 'expense', amount: 350000 }] },
+          { date: '24 Juli 2026', items: [{ title: 'Isi bensin & transportasi', cat: 'Transportasi', type: 'expense', amount: 200000 }] }
+        ]
+      },
+      {
+        id: 'agu',
+        label: 'Agustus 2026',
+        short: 'Agu 2026',
+        income: 2000000,
+        expense: 780000,
+        cats: [
+          { name: 'Makanan', amount: 330000, color: '#1D4ED8' },
+          { name: 'Transportasi', amount: 180000, color: '#0EA5E9' },
+          { name: 'Kebutuhan Kuliah', amount: 270000, color: '#10B981' }
+        ],
+        days: [
+          { date: '02 Agustus 2026', items: [{ title: 'Uang saku bulanan', cat: 'Uang Bulanan', type: 'income', amount: 2000000 }] },
+          { date: '17 Agustus 2026', items: [{ title: 'Print laporan praktikum', cat: 'Kebutuhan Kuliah', type: 'expense', amount: 270000 }] },
+          { date: '25 Agustus 2026', items: [{ title: 'Makan harian kantin', cat: 'Makanan', type: 'expense', amount: 330000 }, { title: 'Ojek online & bensin', cat: 'Transportasi', type: 'expense', amount: 180000 }] }
+        ]
+      },
+      {
+        id: 'sep',
+        label: 'September 2026',
+        short: 'Sep 2026',
+        income: 2200000,
+        expense: 820000,
+        cats: [
+          { name: 'Makanan', amount: 340000, color: '#1D4ED8' },
+          { name: 'Transportasi', amount: 180000, color: '#0EA5E9' },
+          { name: 'Kebutuhan Kuliah', amount: 300000, color: '#10B981' }
+        ],
+        days: [
+          { date: '01 September 2026', items: [{ title: 'Uang bulanan + bonus proyek', cat: 'Uang Bulanan', type: 'income', amount: 2200000 }] },
+          { date: '12 September 2026', items: [{ title: 'Alat tulis & jilid makalah', cat: 'Kebutuhan Kuliah', type: 'expense', amount: 300000 }] },
+          { date: '22 September 2026', items: [{ title: 'Makan bersama tim', cat: 'Makanan', type: 'expense', amount: 340000 }, { title: 'Bensin motor', cat: 'Transportasi', type: 'expense', amount: 180000 }] }
+        ]
+      },
+      {
+        id: 'okt',
+        label: 'Oktober 2026',
+        short: 'Okt 2026',
+        income: 2000000,
+        expense: 750000,
+        cats: [
+          { name: 'Makanan', amount: 320000, color: '#1D4ED8' },
+          { name: 'Transportasi', amount: 160000, color: '#0EA5E9' },
+          { name: 'Kebutuhan Kuliah', amount: 270000, color: '#10B981' }
+        ],
+        days: [
+          { date: '03 Oktober 2026', items: [{ title: 'Transfer uang bulanan', cat: 'Uang Bulanan', type: 'income', amount: 2000000 }] },
+          { date: '15 Oktober 2026', items: [{ title: 'Modul kuliah UTS', cat: 'Kebutuhan Kuliah', type: 'expense', amount: 270000 }] },
+          { date: '27 Oktober 2026', items: [{ title: 'Konsumsi harian', cat: 'Makanan', type: 'expense', amount: 320000 }, { title: 'Transportasi kampus', cat: 'Transportasi', type: 'expense', amount: 160000 }] }
+        ]
+      },
+      {
+        id: 'nov',
+        label: 'November 2026',
+        short: 'Nov 2026',
+        income: 2000000,
+        expense: 750000,
+        cats: [
+          { name: 'Makanan', amount: 360000, color: '#1D4ED8' },
+          { name: 'Transportasi', amount: 170000, color: '#0EA5E9' },
+          { name: 'Kebutuhan Kuliah', amount: 220000, color: '#10B981' }
+        ],
+        days: [
+          { date: '01 November 2026', items: [{ title: 'Uang bulanan', cat: 'Uang Bulanan', type: 'income', amount: 2000000 }] },
+          { date: '18 November 2026', items: [{ title: 'Makan & camilan', cat: 'Makanan', type: 'expense', amount: 360000 }] },
+          { date: '26 November 2026', items: [{ title: 'Print tugas besar', cat: 'Kebutuhan Kuliah', type: 'expense', amount: 220000 }, { title: 'Bensin & parkir', cat: 'Transportasi', type: 'expense', amount: 170000 }] }
+        ]
+      },
+      {
+        id: 'des',
+        label: 'Desember 2026',
+        short: 'Des 2026',
+        income: 2000000,
+        expense: 600000,
+        cats: [
+          { name: 'Makanan', amount: 250000, color: '#1D4ED8' },
+          { name: 'Transportasi', amount: 150000, color: '#0EA5E9' },
+          { name: 'Kebutuhan Kuliah', amount: 200000, color: '#10B981' }
+        ],
+        days: [
+          { date: '10 Desember 2026', items: [{ title: 'Transfer uang bulanan', cat: 'Uang Bulanan', type: 'income', amount: 2000000 }] },
+          { date: '11 Desember 2026', items: [{ title: 'Makan & kantin kampus', cat: 'Makanan', type: 'expense', amount: 250000 }] },
+          { date: '12 Desember 2026', items: [{ title: 'Fotokopi & print tugas', cat: 'Kebutuhan Kuliah', type: 'expense', amount: 200000 }, { title: 'Bensin motor & parkir', cat: 'Transportasi', type: 'expense', amount: 150000 }] }
+        ]
+      }
+    ];
+
+    let activeMonthId = 'des';
+
+    function rp(n) {
+      return 'Rp' + Math.round(Number(n) || 0).toLocaleString('id-ID');
+    }
+
+    function renderMonthSlider() {
+      const slider = document.getElementById('month-slider');
+      slider.innerHTML = monthlyReports.map(m => `
+        <button type="button" class="month-pill ${m.id === activeMonthId ? 'is-active' : ''}" onclick="selectMonth('${m.id}')">
+          <strong>${m.short}</strong>
+          <span class="hint mono">Sisa ${rp(m.income - m.expense)}</span>
+        </button>
+      `).join('');
+    }
+
+    window.selectMonth = function(id) {
+      activeMonthId = id;
+      const exportSelect = document.getElementById('export-month-select');
+      if (exportSelect) exportSelect.value = id;
+      renderMonthSlider();
+      const data = monthlyReports.find(m => m.id === id) || monthlyReports[monthlyReports.length - 1];
+
+      document.getElementById('rep-in').textContent = rp(data.income);
+      document.getElementById('rep-out').textContent = rp(data.expense);
+      document.getElementById('rep-bal').textContent = rp(data.income - data.expense);
+      document.getElementById('lap-kat-heading').textContent = `Pengeluaran per kategori (${data.label})`;
+      document.getElementById('donut-total').textContent = rp(data.expense);
+
+      const circ = 465;
+      const d0 = Math.round((data.cats[0].amount / data.expense) * circ);
+      const d1 = Math.round((data.cats[1].amount / data.expense) * circ);
+      const d2 = circ - d0 - d1;
+
+      document.getElementById('donut-makan').setAttribute('stroke-dasharray', `${d0} ${circ}`);
+      document.getElementById('donut-trans').setAttribute('stroke-dasharray', `${d1} ${circ}`);
+      document.getElementById('donut-trans').setAttribute('stroke-dashoffset', `-${d0}`);
+      document.getElementById('donut-kuliah').setAttribute('stroke-dasharray', `${d2} ${circ}`);
+      document.getElementById('donut-kuliah').setAttribute('stroke-dashoffset', `-${d0 + d1}`);
+
+      document.getElementById('rep-cat-list').innerHTML = data.cats.map(c => {
+        const pct = Math.round((c.amount / data.expense) * 100);
+        return `<div class="list-row"><span><span class="color-dot" style="background:${c.color}"></span><strong>${c.name}</strong></span><span class="mono bold">${rp(c.amount)} (${pct}%)</span></div>`;
+      }).join('');
+
+      document.getElementById('daily-badge').textContent = `${data.days.length} Hari Aktif`;
+      document.getElementById('daily-breakdown').innerHTML = data.days.map(day => `
+        <div class="card card-subtle">
+          <div class="row-between mb-2">
+            <strong>${day.date}</strong>
+            <span class="hint">${day.items.length} transaksi</span>
+          </div>
+          <div class="stack">
+            ${day.items.map(item => `
+              <div class="list-row">
+                <div>
+                  <strong>${item.title}</strong>
+                  <div class="hint">${item.cat}</div>
+                </div>
+                <span class="mono ${item.type === 'income' ? 'txt-leaf' : 'txt-coral'}">
+                  ${item.type === 'income' ? '+' : '-'}${rp(item.amount)}
+                </span>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+    };
+
+    function renderYearly() {
+      const maxVal = 2400000;
+      document.getElementById('year-bars').innerHTML = monthlyReports.map(m => {
+        const hIn = Math.round((m.income / maxVal) * 120);
+        const hOut = Math.round((m.expense / maxVal) * 120);
+        return `
+          <div class="year-col">
+            <div class="year-bar-pair" title="${m.label}: Masuk ${rp(m.income)}, Keluar ${rp(m.expense)}">
+              <div class="year-bar is-in" style="height:${hIn}px"></div>
+              <div class="year-bar is-out" style="height:${hOut}px"></div>
+            </div>
+            <strong class="hint">${m.short.split(' ')[0]}</strong>
+            <span class="hint mono" style="font-size:0.75rem">${rp(m.income - m.expense)}</span>
+          </div>
+        `;
+      }).join('');
+    }
+
+    document.getElementById('slide-left').addEventListener('click', () => {
+      document.getElementById('month-slider').scrollBy({ left: -240, behavior: 'smooth' });
+    });
+    document.getElementById('slide-right').addEventListener('click', () => {
+      document.getElementById('month-slider').scrollBy({ left: 240, behavior: 'smooth' });
+    });
+
+    const tabBulanan = document.getElementById('tab-bulanan');
+    const tabTahunan = document.getElementById('tab-tahunan');
+    const viewBulanan = document.getElementById('view-bulanan');
+    const viewTahunan = document.getElementById('view-tahunan');
+
+    tabBulanan.addEventListener('click', () => {
+      tabBulanan.classList.add('is-active');
+      tabTahunan.classList.remove('is-active');
+      viewBulanan.hidden = false;
+      viewTahunan.hidden = true;
+    });
+
+    tabTahunan.addEventListener('click', () => {
+      tabTahunan.classList.add('is-active');
+      tabBulanan.classList.remove('is-active');
+      viewTahunan.hidden = false;
+      viewBulanan.hidden = true;
+    });
+
+    const exportSelectEl = document.getElementById('export-month-select');
+    if (exportSelectEl) {
+      exportSelectEl.addEventListener('change', (e) => {
+        selectMonth(e.target.value);
+      });
+    }
+
+    document.getElementById('btn-export-excel').addEventListener('click', (e) => {
+      e.preventDefault();
+    });
+    document.getElementById('btn-export-pdf').addEventListener('click', (e) => {
+      e.preventDefault();
+    });
+
+    selectMonth('des');
+    renderYearly();
+    setTimeout(() => {
+      const slider = document.getElementById('month-slider');
+      slider.scrollLeft = slider.scrollWidth;
+    }, 50);
+  </script>
+</body>
+</html>

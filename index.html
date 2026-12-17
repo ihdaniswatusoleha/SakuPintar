@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masuk &amp; Daftar — SakuPintar</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Lewati ke formulir masuk</a>
+
+  <main id="main-content" class="auth-wrapper" tabindex="-1">
+    <section class="card auth-card" aria-labelledby="auth-heading">
+      <div class="auth-top">
+        <div class="brand brand-center">
+          <span class="brand-logo"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg></span></span>
+          <span class="brand-info">
+            <strong>SakuPintar</strong>
+            <small>Atur keuangan, raih tujuanmu.</small>
+          </span>
+        </div>
+        <h1 id="auth-heading">Selamat datang di SakuPintar</h1>
+        <p class="muted" id="auth-subtitle">Masuk ke akunmu atau daftar akun mahasiswa baru.</p>
+      </div>
+
+      <!-- Tab Switch Login / Register -->
+      <div class="auth-tabs" role="tablist" aria-label="Pilih Masuk atau Daftar">
+        <button type="button" class="auth-tab is-active" id="tab-login" role="tab" aria-selected="true">Masuk</button>
+        <button type="button" class="auth-tab" id="tab-register" role="tab" aria-selected="false">Daftar (Register)</button>
+      </div>
+
+      <div id="auth-msg" class="alert alert-leaf mb-3" role="status" hidden></div>
+
+      <!-- Form Masuk (Login) -->
+      <form id="form-login" action="beranda.html">
+        <div class="field">
+          <label for="login-email">Email kampus atau pribadi</label>
+          <input type="email" id="login-email" placeholder="nama@kampus.ac.id" value="niswa@kampus.ac.id" required>
+        </div>
+
+        <div class="field">
+          <label for="login-password">Kata sandi</label>
+          <input type="password" id="login-password" placeholder="Masukkan kata sandi" value="123456" required>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-lg btn-full">
+          <span>Masuk ke Beranda</span>
+          <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></span>
+        </button>
+      </form>
+
+      <!-- Form Daftar (Register) -->
+      <form id="form-register" hidden>
+        <div class="field">
+          <label for="reg-name">Nama lengkap</label>
+          <input type="text" id="reg-name" placeholder="Contoh: Niswa Aulia" required>
+        </div>
+
+        <div class="field">
+          <label for="reg-email">Email kampus atau pribadi</label>
+          <input type="email" id="reg-email" placeholder="nama@kampus.ac.id" required>
+        </div>
+
+        <div class="field">
+          <label for="reg-kampus">Asal kampus / universitas</label>
+          <input type="text" id="reg-kampus" placeholder="Contoh: Universitas SakuPintar Indonesia" required>
+        </div>
+
+        <div class="field">
+          <label for="reg-password">Buat kata sandi</label>
+          <input type="password" id="reg-password" placeholder="Minimal 6 karakter" minlength="6" required>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-lg btn-full">
+          <span>Daftar &amp; Masuk</span>
+          <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg></span>
+        </button>
+      </form>
+
+      <div class="divider"><span>atau</span></div>
+
+      <a href="beranda.html" class="btn btn-soft btn-lg btn-full">
+        <span>Masuk dengan Google</span>
+        <span class="badge badge-sim">Simulasi</span>
+      </a>
+    </section>
+  </main>
+
+  <!-- ==================== MASKOT BERUANG SAKU-AI ==================== -->
+  <a href="sakuai.html" class="bear-mascot" aria-label="Tanya SakuAI" title="Halo! Klik aku untuk tanya SakuAI">
+    <span class="bear-bubble">Tanya SakuAI!</span>
+    <svg class="bear-svg" viewBox="0 0 120 155" width="76" height="98" aria-hidden="true">
+      <!-- Bayangan lantai -->
+      <ellipse class="bear-shadow" cx="60" cy="147" rx="30" ry="6" fill="rgba(15, 23, 42, 0.14)"/>
+      <!-- Kaki kiri & kanan -->
+      <g class="bear-leg-left">
+        <rect x="37" y="114" width="18" height="28" rx="9" fill="#92400E"/>
+        <ellipse cx="46" cy="141" rx="11" ry="6" fill="#78350F"/>
+        <ellipse cx="46" cy="141" rx="6" ry="3" fill="#FDE68A"/>
+      </g>
+      <g class="bear-leg-right">
+        <rect x="65" y="114" width="18" height="28" rx="9" fill="#92400E"/>
+        <ellipse cx="74" cy="141" rx="11" ry="6" fill="#78350F"/>
+        <ellipse cx="74" cy="141" rx="6" ry="3" fill="#FDE68A"/>
+      </g>
+      <!-- Badan & Kaos SakuPintar -->
+      <g class="bear-torso">
+        <rect x="30" y="68" width="60" height="54" rx="26" fill="#B45309"/>
+        <!-- Kaos biru SakuPintar -->
+        <path d="M32 82 C32 72, 88 72, 88 82 L86 112 C86 118, 34 118, 34 112 Z" fill="#1D4ED8"/>
+        <!-- Saku kecil di kaos -->
+        <path d="M64 90 H78 V100 C78 104, 64 104, 64 100 Z" fill="#DBEAFE"/>
+        <circle cx="71" cy="94" r="2.2" fill="#FBBF24"/>
+      </g>
+      <!-- Tangan kiri -->
+      <g class="bear-arm-left">
+        <rect x="16" y="75" width="16" height="32" rx="8" transform="rotate(14 24 80)" fill="#B45309"/>
+        <circle cx="19" cy="105" r="7" fill="#FDE68A"/>
+      </g>
+      <!-- Tangan kanan melambai -->
+      <g class="bear-arm-right">
+        <rect x="86" y="56" width="16" height="32" rx="8" transform="rotate(-38 92 78)" fill="#B45309"/>
+        <circle cx="103" cy="57" r="7" fill="#FDE68A"/>
+      </g>
+      <!-- Kepala Beruang -->
+      <g class="bear-head">
+        <!-- Telinga -->
+        <circle cx="34" cy="24" r="12" fill="#92400E"/>
+        <circle cx="34" cy="24" r="6.5" fill="#FDE68A"/>
+        <circle cx="86" cy="24" r="12" fill="#92400E"/>
+        <circle cx="86" cy="24" r="6.5" fill="#FDE68A"/>
+        <!-- Wajah -->
+        <ellipse cx="60" cy="46" rx="32" ry="27" fill="#B45309"/>
+        <!-- Moncong -->
+        <ellipse cx="60" cy="53" rx="14" ry="10.5" fill="#FEF3C7"/>
+        <!-- Hidung & Senyum -->
+        <ellipse cx="60" cy="49" rx="5.5" ry="3.8" fill="#0F172A"/>
+        <path d="M54 56 Q60 61 66 56" stroke="#0F172A" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+        <!-- Mata berkedip -->
+        <g class="bear-eyes">
+          <circle cx="47" cy="41" r="3.5" fill="#0F172A"/>
+          <circle cx="48.2" cy="39.8" r="1.2" fill="#FFFFFF"/>
+          <circle cx="73" cy="41" r="3.5" fill="#0F172A"/>
+          <circle cx="74.2" cy="39.8" r="1.2" fill="#FFFFFF"/>
+        </g>
+        <!-- Pipi merona -->
+        <ellipse cx="40" cy="49" rx="4.5" ry="2.5" fill="#FCA5A5" opacity="0.75"/>
+        <ellipse cx="80" cy="49" rx="4.5" ry="2.5" fill="#FCA5A5" opacity="0.75"/>
+      </g>
+    </svg>
+  </a>
+
+  <script>
+    const tabLogin = document.getElementById('tab-login');
+    const tabRegister = document.getElementById('tab-register');
+    const formLogin = document.getElementById('form-login');
+    const formRegister = document.getElementById('form-register');
+    const authHeading = document.getElementById('auth-heading');
+    const authMsg = document.getElementById('auth-msg');
+
+    function setAuthMode(mode) {
+      const isLogin = mode === 'login';
+      tabLogin.classList.toggle('is-active', isLogin);
+      tabRegister.classList.toggle('is-active', !isLogin);
+      tabLogin.setAttribute('aria-selected', isLogin);
+      tabRegister.setAttribute('aria-selected', !isLogin);
+      formLogin.hidden = !isLogin;
+      formRegister.hidden = isLogin;
+      authHeading.textContent = isLogin ? 'Masuk ke SakuPintar' : 'Daftar Akun Baru';
+      authMsg.hidden = true;
+    }
+
+    tabLogin.addEventListener('click', () => setAuthMode('login'));
+    tabRegister.addEventListener('click', () => setAuthMode('register'));
+
+    formRegister.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const nama = document.getElementById('reg-name').value.trim();
+      const email = document.getElementById('reg-email').value.trim();
+      const kampus = document.getElementById('reg-kampus').value.trim();
+      if (!nama || !email) return;
+
+      localStorage.setItem('sakupintar_profile_v6', JSON.stringify({
+        name: nama,
+        email: email,
+        kampus: kampus || 'Universitas SakuPintar Indonesia',
+        allowance: 2000000
+      }));
+
+      authMsg.textContent = `Akun untuk ${nama} berhasil dibuat! Mengalihkan ke Beranda...`;
+      authMsg.hidden = false;
+      setTimeout(() => {
+        window.location.href = 'beranda.html';
+      }, 900);
+    });
+  </script>
+</body>
+</html>

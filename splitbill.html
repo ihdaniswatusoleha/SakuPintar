@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Split Bill — SakuPintar</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
+
+  <div class="app-layout">
+    <!-- ==================== SIDEBAR DESKTOP ==================== -->
+    <aside class="sidebar" aria-label="Navigasi desktop">
+      <a href="beranda.html" class="brand">
+        <span class="brand-logo"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg></span></span>
+        <span class="brand-info">
+          <strong>SakuPintar</strong>
+          <small>Keuangan mahasiswa</small>
+        </span>
+      </a>
+
+      <nav aria-label="Menu utama">
+        <ul class="nav-list">
+          <li><a href="beranda.html" class="nav-link"><span class="nav-left"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span><span>Beranda</span></span></a></li>
+          <li><a href="transaksi.html" class="nav-link"><span class="nav-left"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M8 7h8M8 11h8M8 15h5"/></svg></span><span>Transaksi</span></span></a></li>
+          <li><a href="rencana.html" class="nav-link"><span class="nav-left"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span><span>Rencana Keuangan</span></span></a></li>
+          <li><a href="splitbill.html" class="nav-link" aria-current="page"><span class="nav-left"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><span>Split Bill</span></span></a></li>
+          <li><a href="laporan.html" class="nav-link"><span class="nav-left"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.2 15.9A10 10 0 1 1 8 2.8"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg></span><span>Laporan Keuangan</span></span></a></li>
+          <li><a href="sakuai.html" class="nav-link"><span class="nav-left"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.9 5.8L4.3 12l5.8 1.9L12 20l1.9-6.1L19.7 12l-5.8-3.2Z"/></svg></span><span>SakuAI</span></span></a></li>
+          <li><a href="sambungkan-akun.html" class="nav-link"><span class="nav-left"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.8 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></span><span>Sambungkan Akun</span></span></a></li>
+          <li><a href="profil.html" class="nav-link"><span class="nav-left"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span><span>Profil &amp; Akun</span></span></a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- ==================== KONTEN UTAMA ==================== -->
+    <div class="content-area">
+      <header class="mobile-bar">
+        <a href="beranda.html" class="brand">
+          <span class="brand-logo brand-logo-sm"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg></span></span>
+          <strong>SakuPintar</strong>
+        </a>
+        <a href="profil.html" class="btn btn-soft btn-icon" aria-label="Buka Profil">
+          <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
+        </a>
+      </header>
+
+      <main id="main-content" class="container" tabindex="-1">
+        <header class="page-head">
+          <div>
+            <h1>Split Bill</h1>
+            <p class="muted">Bagi tagihan makan bareng, patungan tugas, atau kos secara adil dan cepat.</p>
+          </div>
+        </header>
+
+        <!-- Ringkasan Split Bill Dinamis -->
+        <section class="grid-3" aria-label="Ringkasan split bill">
+          <div class="card stat-card">
+            <span class="stat-label">Total tagihan aktif</span>
+            <span class="stat-num mono" id="sb-sum-total">Rp180.000</span>
+            <p class="hint" id="sb-sum-count">2 patungan berjalan</p>
+          </div>
+          <div class="card stat-card">
+            <span class="stat-label">Belum dibayar teman</span>
+            <span class="stat-num mono txt-coral" id="sb-sum-unpaid">Rp60.000</span>
+            <p class="hint" id="sb-sum-unpaid-people">Menunggu 2 orang</p>
+          </div>
+          <div class="card stat-card">
+            <span class="stat-label">Sudah lunas</span>
+            <span class="stat-num mono txt-leaf" id="sb-sum-paid">Rp120.000</span>
+            <p class="hint">Termasuk bagianmu</p>
+          </div>
+        </section>
+
+        <!-- Form Tambah Split Bill (Fungsional) -->
+        <section class="card" aria-labelledby="sb-form-heading">
+          <h2 id="sb-form-heading" class="mb-3">Buat pembagian tagihan baru</h2>
+          <form id="sb-form">
+            <div class="grid-3">
+              <div class="field mb-0">
+                <label for="sb-title">Nama kegiatan / tagihan</label>
+                <input type="text" id="sb-title" placeholder="Contoh: Makan siang kelompok" required>
+              </div>
+              <div class="field mb-0">
+                <label for="sb-total">Total tagihan (Rp)</label>
+                <input type="number" id="sb-total" class="mono" min="1000" step="1000" value="120000" required>
+              </div>
+              <div class="field mb-0">
+                <label for="sb-people">Jumlah orang</label>
+                <input type="number" id="sb-people" class="mono" min="2" max="20" value="4" required>
+              </div>
+            </div>
+
+            <div class="grid-2 mt-4">
+              <div class="field mb-0">
+                <label for="sb-members">Daftar anggota (pisahkan dengan koma)</label>
+                <input type="text" id="sb-members" value="Niswa (Kamu), Rina, Dika, Budi" required>
+              </div>
+              <div class="field mb-0">
+                <label for="sb-method">Metode pembagian</label>
+                <select id="sb-method">
+                  <option value="equal">Bagi rata otomatis</option>
+                  <option value="round">Bagi rata &amp; bulatkan ke ribuan</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="row-between mt-4">
+              <span class="hint">Estimasi per orang: <strong class="mono" id="sb-per-person">Rp30.000</strong></span>
+              <button type="submit" class="btn btn-primary btn-lg">Simpan split bill</button>
+            </div>
+          </form>
+        </section>
+
+        <!-- Daftar Split Bill -->
+        <section class="card" aria-labelledby="sb-list-heading">
+          <div class="row-between mb-4">
+            <div>
+              <h2 id="sb-list-heading">Daftar patungan</h2>
+              <p class="muted">Klik tombol status anggota untuk menandai sudah lunas atau belum bayar.</p>
+            </div>
+          </div>
+
+          <div class="grid-2" id="sb-list"></div>
+        </section>
+      </main>
+    </div>
+
+    <!-- ==================== BILAH BAWAH PONSEL (MURNI HTML) ==================== -->
+    <nav class="bottom-nav" aria-label="Navigasi ponsel">
+      <a href="beranda.html" class="bottom-link">
+        <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span><span>Beranda</span>
+      </a>
+      <a href="transaksi.html" class="bottom-link">
+        <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M8 7h8M8 11h8M8 15h5"/></svg></span><span>Transaksi</span>
+      </a>
+      <a href="transaksi.html#form-catat" class="bottom-link bottom-catat">
+        <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></span><span>Catat</span>
+      </a>
+      <a href="rencana.html" class="bottom-link">
+        <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span><span>Rencana</span>
+      </a>
+      <details class="more-menu">
+        <summary class="bottom-link"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg></span><span>Lainnya</span></summary>
+        <div class="more-popup">
+          <a href="splitbill.html">Split Bill</a>
+          <a href="laporan.html">Laporan Keuangan</a>
+          <a href="sakuai.html">SakuAI</a>
+          <a href="sambungkan-akun.html">Sambungkan Akun</a>
+          <a href="profil.html">Profil &amp; Akun</a>
+        </div>
+      </details>
+    </nav>
+  </div>
+
+  <!-- ==================== MASKOT BERUANG SAKU-AI ==================== -->
+  <a href="sakuai.html" class="bear-mascot" aria-label="Tanya SakuAI" title="Halo! Klik aku untuk tanya SakuAI">
+    <span class="bear-bubble">Tanya SakuAI!</span>
+    <svg class="bear-svg" viewBox="0 0 120 155" width="76" height="98" aria-hidden="true">
+      <!-- Bayangan lantai -->
+      <ellipse class="bear-shadow" cx="60" cy="147" rx="30" ry="6" fill="rgba(15, 23, 42, 0.14)"/>
+      <!-- Kaki kiri & kanan -->
+      <g class="bear-leg-left">
+        <rect x="37" y="114" width="18" height="28" rx="9" fill="#92400E"/>
+        <ellipse cx="46" cy="141" rx="11" ry="6" fill="#78350F"/>
+        <ellipse cx="46" cy="141" rx="6" ry="3" fill="#FDE68A"/>
+      </g>
+      <g class="bear-leg-right">
+        <rect x="65" y="114" width="18" height="28" rx="9" fill="#92400E"/>
+        <ellipse cx="74" cy="141" rx="11" ry="6" fill="#78350F"/>
+        <ellipse cx="74" cy="141" rx="6" ry="3" fill="#FDE68A"/>
+      </g>
+      <!-- Badan & Kaos SakuPintar -->
+      <g class="bear-torso">
+        <rect x="30" y="68" width="60" height="54" rx="26" fill="#B45309"/>
+        <!-- Kaos biru SakuPintar -->
+        <path d="M32 82 C32 72, 88 72, 88 82 L86 112 C86 118, 34 118, 34 112 Z" fill="#1D4ED8"/>
+        <!-- Saku kecil di kaos -->
+        <path d="M64 90 H78 V100 C78 104, 64 104, 64 100 Z" fill="#DBEAFE"/>
+        <circle cx="71" cy="94" r="2.2" fill="#FBBF24"/>
+      </g>
+      <!-- Tangan kiri -->
+      <g class="bear-arm-left">
+        <rect x="16" y="75" width="16" height="32" rx="8" transform="rotate(14 24 80)" fill="#B45309"/>
+        <circle cx="19" cy="105" r="7" fill="#FDE68A"/>
+      </g>
+      <!-- Tangan kanan melambai -->
+      <g class="bear-arm-right">
+        <rect x="86" y="56" width="16" height="32" rx="8" transform="rotate(-38 92 78)" fill="#B45309"/>
+        <circle cx="103" cy="57" r="7" fill="#FDE68A"/>
+      </g>
+      <!-- Kepala Beruang -->
+      <g class="bear-head">
+        <!-- Telinga -->
+        <circle cx="34" cy="24" r="12" fill="#92400E"/>
+        <circle cx="34" cy="24" r="6.5" fill="#FDE68A"/>
+        <circle cx="86" cy="24" r="12" fill="#92400E"/>
+        <circle cx="86" cy="24" r="6.5" fill="#FDE68A"/>
+        <!-- Wajah -->
+        <ellipse cx="60" cy="46" rx="32" ry="27" fill="#B45309"/>
+        <!-- Moncong -->
+        <ellipse cx="60" cy="53" rx="14" ry="10.5" fill="#FEF3C7"/>
+        <!-- Hidung & Senyum -->
+        <ellipse cx="60" cy="49" rx="5.5" ry="3.8" fill="#0F172A"/>
+        <path d="M54 56 Q60 61 66 56" stroke="#0F172A" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+        <!-- Mata berkedip -->
+        <g class="bear-eyes">
+          <circle cx="47" cy="41" r="3.5" fill="#0F172A"/>
+          <circle cx="48.2" cy="39.8" r="1.2" fill="#FFFFFF"/>
+          <circle cx="73" cy="41" r="3.5" fill="#0F172A"/>
+          <circle cx="74.2" cy="39.8" r="1.2" fill="#FFFFFF"/>
+        </g>
+        <!-- Pipi merona -->
+        <ellipse cx="40" cy="49" rx="4.5" ry="2.5" fill="#FCA5A5" opacity="0.75"/>
+        <ellipse cx="80" cy="49" rx="4.5" ry="2.5" fill="#FCA5A5" opacity="0.75"/>
+      </g>
+    </svg>
+  </a>
+
+  <script>
+    const SB_KEY = 'sakupintar_splitbill_v6';
+
+    const defaultBills = [
+      {
+        id: 1,
+        title: 'Makan siang kelompok',
+        total: 120000,
+        members: [
+          { name: 'Niswa (Kamu)', paid: true },
+          { name: 'Rina', paid: true },
+          { name: 'Dika', paid: false },
+          { name: 'Budi', paid: false }
+        ]
+      },
+      {
+        id: 2,
+        title: 'Print & jilid makalah',
+        total: 60000,
+        members: [
+          { name: 'Niswa (Kamu)', paid: true },
+          { name: 'Salsa', paid: true }
+        ]
+      }
+    ];
+
+    let bills = JSON.parse(localStorage.getItem(SB_KEY)) || defaultBills;
+
+    function rp(n) {
+      return 'Rp' + Math.round(Number(n) || 0).toLocaleString('id-ID');
+    }
+
+    function hitungPerOrang() {
+      const total = Number(document.getElementById('sb-total').value) || 0;
+      const people = Math.max(2, Number(document.getElementById('sb-people').value) || 2);
+      const method = document.getElementById('sb-method').value;
+      let per = total / people;
+      if (method === 'round') per = Math.ceil(per / 1000) * 1000;
+      document.getElementById('sb-per-person').textContent = rp(per);
+      return Math.round(per);
+    }
+
+    function renderBills() {
+      let grandTotal = 0;
+      let grandUnpaid = 0;
+      let grandPaid = 0;
+      let unpaidPeopleCount = 0;
+
+      const wadah = document.getElementById('sb-list');
+      wadah.innerHTML = bills.map(bill => {
+        const count = bill.members.length;
+        const share = Math.round(bill.total / Math.max(1, count));
+        const paidCount = bill.members.filter(m => m.paid).length;
+        const unpaidCount = count - paidCount;
+
+        grandTotal += bill.total;
+        grandPaid += paidCount * share;
+        grandUnpaid += unpaidCount * share;
+        unpaidPeopleCount += unpaidCount;
+
+        const allPaid = unpaidCount === 0;
+        return `
+          <article class="card card-subtle">
+            <div class="row-between mb-2">
+              <strong>${bill.title}</strong>
+              <span class="badge ${allPaid ? 'badge-leaf' : 'badge-sun'}">${allPaid ? 'Lunas semua' : 'Sebagian lunas'}</span>
+            </div>
+            <p class="hint mb-3">Total <strong class="mono">${rp(bill.total)}</strong> • ${count} orang (<strong class="mono">${rp(share)}</strong>/orang)</p>
+            <div class="stack">
+              ${bill.members.map((m, idx) => `
+                <div class="list-row">
+                  <span><strong>${m.name}</strong></span>
+                  <button type="button" class="btn btn-sm ${m.paid ? 'btn-leaf' : 'btn-danger'}" onclick="toggleMemberPaid(${bill.id}, ${idx})">
+                    ${m.paid ? '✓ Lunas' : 'Tandai Lunas'}
+                  </button>
+                </div>
+              `).join('')}
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      document.getElementById('sb-sum-total').textContent = rp(grandTotal);
+      document.getElementById('sb-sum-count').textContent = `${bills.length} patungan berjalan`;
+      document.getElementById('sb-sum-unpaid').textContent = rp(grandUnpaid);
+      document.getElementById('sb-sum-unpaid-people').textContent = `Menunggu ${unpaidPeopleCount} orang`;
+      document.getElementById('sb-sum-paid').textContent = rp(grandPaid);
+    }
+
+    window.toggleMemberPaid = function(billId, memberIdx) {
+      bills = bills.map(b => {
+        if (b.id === billId) {
+          const updatedMembers = b.members.map((m, i) => i === memberIdx ? { ...m, paid: !m.paid } : m);
+          return { ...b, members: updatedMembers };
+        }
+        return b;
+      });
+      localStorage.setItem(SB_KEY, JSON.stringify(bills));
+      renderBills();
+    };
+
+    document.getElementById('sb-total').addEventListener('input', hitungPerOrang);
+    document.getElementById('sb-people').addEventListener('input', hitungPerOrang);
+    document.getElementById('sb-method').addEventListener('change', hitungPerOrang);
+
+    document.getElementById('sb-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const title = document.getElementById('sb-title').value.trim();
+      const total = Number(document.getElementById('sb-total').value) || 0;
+      const people = Math.max(2, Number(document.getElementById('sb-people').value) || 2);
+      const rawMembers = document.getElementById('sb-members').value.split(',').map(s => s.trim()).filter(Boolean);
+
+      if (!title || total <= 0) return;
+
+      const members = [];
+      for (let i = 0; i < people; i++) {
+        const name = rawMembers[i] || (i === 0 ? 'Niswa (Kamu)' : `Teman ${i}`);
+        members.push({ name, paid: i === 0 });
+      }
+
+      bills.unshift({ id: Date.now(), title, total, members });
+      localStorage.setItem(SB_KEY, JSON.stringify(bills));
+      document.getElementById('sb-title').value = '';
+      renderBills();
+    });
+
+    hitungPerOrang();
+    renderBills();
+  </script>
+</body>
+</html>
